@@ -151,3 +151,8 @@ The console also prints a table of the top-10 pairs (rank, forward sequence, rev
 - If a primer sequence occurs more than once in the gene, only the first occurrence is used.
 - Disqualification thresholds (hairpin −3.0, homodimer −4.0, heterodimer −4.5, 3'-end dimer −3.5 kcal/mol) and the 3'-end stability window (−9 to −5 kcal/mol) are hard-coded in the scoring functions, not in `CONFIG`.
 - Large genes with many candidates can take a long time because every pair remaining after the product-size filter goes through primer3 dimer calculations.
+
+
+## Contact me
+**if any questions occurred, feel free to email me**
+- sj.mirzaee2001@gmail.com
