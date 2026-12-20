@@ -56,8 +56,8 @@ PrimerForge is a Python-based bioinformatics pipeline that evaluates manually de
    CONFIG = {
        "gene_file": r"path/to/your/gene.fasta",
        "primers": {
-           "Fwd_Manual": "AGCAATACAGATCCATGGGA",
-           "Rev_Manual": "TGAAGCACCTCATTCATCATCC",
+           "Fwd_Manual": "Example",
+           "Rev_Manual": "Example",
        },
        "output_dir": r"path/to/output_folder",
        "exon_boundaries": [],  # Optional: e.g., [245, 489, 732]
